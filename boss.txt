@@ -1,0 +1,48 @@
+# Boss直聘主域名拦截
+||zhipin.com^
+||bosszhipin.com^
+
+# 子域名通配符拦截（涵盖所有层级的子域名）
+*.zhipin.com^
+*.bosszhipin.com^
+*.*.zhipin.com^
+*.*.bosszhipin.com^
+
+# 关联公司及品牌域名（北京华品博睿网络技术有限公司）
+||baishikeji.com^
+*.baishikeji.com^
+*.*.baishikeji.com^
+
+# 移动端及应用相关域名
+||m.zhipin.com^
+||app.zhipin.com^
+||api.zhipin.com^
+||sdk.zhipin.com^
+||push.zhipin.com^
+
+# 资源及CDN相关域名
+||res.zhipin.com^
+||img.zhipin.com^
+||video.zhipin.com^
+||static.zhipin.com^
+||cdn.zhipin.com^
+||cdn.bosszhipin.com^
+
+# 特殊业务线域名
+||job.zhipin.com^
+||company.zhipin.com^
+||school.zhipin.com^
+||event.zhipin.com^
+||service.zhipin.com^
+
+# 广告及追踪域名
+||ad.zhipin.com^
+||track.zhipin.com^
+||analytics.zhipin.com^
+||stat.zhipin.com^
+
+# 防止HTTPS和HTTP的分别匹配
+|http://*.zhipin.com^
+|https://*.zhipin.com^
+|http://*.bosszhipin.com^
+|https://*.bosszhipin.com^
